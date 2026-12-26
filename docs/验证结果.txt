@@ -1,0 +1,15 @@
+环境：Python 3.12.10，独立 venv，无第三方依赖
+命令：python -m unittest discover -s tests -v
+
+test_charge_caps_at_full (test_robot.RobotTests.test_charge_caps_at_full) ... ok
+test_failed_move_does_not_change_state (test_robot.RobotTests.test_failed_move_does_not_change_state) ... ok
+test_failed_pick_does_not_add_item (test_robot.RobotTests.test_failed_pick_does_not_add_item) ... ok
+test_instances_keep_independent_state (test_robot.RobotTests.test_instances_keep_independent_state) ... ok
+test_polymorphic_tasks (test_robot.RobotTests.test_polymorphic_tasks) ... ok
+test_reject_invalid_inputs (test_robot.RobotTests.test_reject_invalid_inputs) ... ok
+test_sort_by_battery (test_robot.RobotTests.test_sort_by_battery) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK
